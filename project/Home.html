@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earnology Academy - Master Online Earning Courses</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#111827', // Indigo Gray
+                            teal: '#14b8a6', // Teal Accent
+                            light: '#f3f4f6' // Light Gray
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        /* Professional Card Hover Effect */
+        .course-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(20, 184, 166, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold text-brand-dark flex items-center gap-2">
+                <span class="bg-brand-teal text-white rounded-full p-1.5 flex items-center justify-center text-xl font-extrabold">$</span>
+                EARNOLOGY <span class="text-brand-teal font-medium text-lg">Academy</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-gray-700 font-medium">
+                <a href="#" class="hover:text-brand-teal transition">Home</a>
+                <a href="#courses" class="hover:text-brand-teal transition">Courses</a>
+                <a href="#" class="hover:text-brand-teal transition">Freelancing</a>
+                <a href="#" class="hover:text-brand-teal transition">Marketing</a>
+                <a href="#" class="hover:text-brand-teal transition">Resources</a>
+            </div>
+
+            <button class="bg-brand-dark text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition shadow-md">
+                Get Started
+            </button>
+
+            <button class="md:hidden text-gray-700">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <section class="bg-white">
+        <div class="container mx-auto px-6 py-20 text-center">
+            <span class="inline-block bg-teal-50 text-brand-teal px-4 py-1.5 rounded-full text-sm font-semibold mb-4 tracking-wide">Your Path to Financial Freedom</span>
+            <h1 class="text-5xl md:text-6xl font-extrabold text-brand-dark leading-tight max-w-4xl mx-auto">
+                Master Online Earning with <span class="text-brand-teal">Proven Methods</span>.
+            </h1>
+            <p class="text-xl text-gray-600 mt-6 max-w-2xl mx-auto">
+                No fluff, just actionable guides. From Upwork strategies to building your Shopify empire—start learning today.
+            </p>
+            <div class="mt-12 flex gap-4 justify-center">
+                <a href="#courses" class="bg-brand-teal text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-teal-600 transition shadow-lg">Browse Courses</a>
+                <a href="#" class="bg-gray-100 text-brand-dark px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-200 transition">How it Works</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="container mx-auto px-6 py-16">
+        <div class="flex items-center justify-between mb-10">
+            <h2 class="text-3xl font-bold text-brand-dark">Featured Earning Guides</h2>
+            <div class="flex gap-2">
+                <button class="bg-white border border-gray-300 px-4 py-1.5 rounded-lg text-sm font-medium hover:border-brand-teal hover:text-brand-teal transition">View All</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            
+            <div class="course-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="bg-teal-100/50 text-brand-teal rounded-xl w-14 h-14 flex items-center justify-center mb-5 border border-teal-200/50">
+                    <span class="text-2xl font-bold">Uw</span>
+                </div>
+                <span class="text-xs font-bold text-brand-teal uppercase tracking-widest">Freelancing</span>
+                <h3 class="text-xl font-semibold text-brand-dark mt-2 mb-3 leading-snug">Upwork Mastery: Get Your First High-Paying Client</h3>
+                <p class="text-gray-600 text-sm mb-5 flex-grow">Complete blueprint for optimizing your profile and winning proposals.</p>
+                <a href="#" class="text-brand-teal font-semibold text-sm flex items-center gap-1.5 group">
+                    Start Learning 
+                    <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </a>
+            </div>
+
+            <div class="course-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="bg-teal-100/50 text-brand-teal rounded-xl w-14 h-14 flex items-center justify-center mb-5 border border-teal-200/50">
+                    <span class="text-2xl font-bold">Sh</span>
+                </div>
+                <span class="text-xs font-bold text-brand-teal uppercase tracking-widest">E-Commerce</span>
+                <h3 class="text-xl font-semibold text-brand-dark mt-2 mb-3 leading-snug">Shopify Dropshipping: Build a 6-Figure Store</h3>
+                <p class="text-gray-600 text-sm mb-5 flex-grow">Step-by-step from niche selection to launching winning ads.</p>
+                <a href="#" class="text-brand-teal font-semibold text-sm flex items-center gap-1.5 group">
+                    Start Learning 
+                    <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </a>
+            </div>
+
+            <div class="course-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="bg-teal-100/50 text-brand-teal rounded-xl w-14 h-14 flex items-center justify-center mb-5 border border-teal-200/50">
+                    <span class="text-2xl font-bold">Dm</span>
+                </div>
+                <span class="text-xs font-bold text-brand-teal uppercase tracking-widest">Digital Marketing</span>
+                <h3 class="text-xl font-semibold text-brand-dark mt-2 mb-3 leading-snug">Social Media Growth Strategies for 2024</h3>
+                <p class="text-gray-600 text-sm mb-5 flex-grow">Master algorithms on Instagram, TikTok, and LinkedIn to build authority.</p>
+                <a href="#" class="text-brand-teal font-semibold text-sm flex items-center gap-1.5 group">
+                    Start Learning 
+                    <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </a>
+            </div>
+
+            <div class="course-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="bg-teal-100/50 text-brand-teal rounded-xl w-14 h-14 flex items-center justify-center mb-5 border border-teal-200/50">
+                    <span class="text-2xl font-bold">Fi</span>
+                </div>
+                <span class="text-xs font-bold text-brand-teal uppercase tracking-widest">Freelancing</span>
+                <h3 class="text-xl font-semibold text-brand-dark mt-2 mb-3 leading-snug">Fiverr Gigs: From $5 to $500 per Order</h3>
+                <p class="text-gray-600 text-sm mb-5 flex-grow">Learn SEO techniques to rank your gigs on the first page.</p>
+                <a href="#" class="text-brand-teal font-semibold text-sm flex items-center gap-1.5 group">
+                    Start Learning 
+                    <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-gray-400 mt-20">
+        <div class="container mx-auto px-6 py-12 grid md:grid-cols-3 gap-8 text-sm">
+            <div>
+                <div class="text-xl font-bold text-white mb-3">EARNOLOGY Academy</div>
+                <p>Empowering individuals in Pakistan to achieve financial independence through digital skills.</p>
+            </div>
+            <div class="flex flex-col gap-2">
+                <h4 class="font-bold text-white mb-2 uppercase tracking-wider">Quick Links</h4>
+                <a href="#" class="hover:text-white transition">About Us</a>
+                <a href="#" class="hover:text-white transition">Contact Support</a>
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-2 uppercase tracking-wider">Follow Us</h4>
+                <div class="flex gap-4 text-xl">
+                    <a href="#" class="hover:text-white transition">🌐</a>
+                    <a href="#" class="hover:text-white transition">📘</a>
+                    <a href="#" class="hover:text-white transition">📸</a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-6 border-t border-gray-800 text-xs">
+            &copy; 2024 Earnology Academy. All methods are based on expert experience, results may vary.
+        </div>
+    </footer>
+
+</body>
+</html>
